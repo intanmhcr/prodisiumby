@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Berita & Kegiatan - Prodi Sistem Informasi UMBY</title>
+    <!-- Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="page-inner">
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-light fixed-top navbar-inner">
+
+    <div class="container">
+        <a class="navbar-brand d-flex align-items-center" href="index.html">
+            <!-- Logo dari URL -->
+            <img src="https://si.mercubuana-yogya.ac.id/storage/new-logo-prodi-si-umby.webp" 
+                 alt="Logo Prodi SI UMBY" 
+     style="max-height: 40px; width: auto;" 
+     class="me-2">
+            <span class="fw-bold">Sistem Informasi</span>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item">
+                    <a class="nav-link" href="index.html">Beranda</a>
+                </li>
+<li class="nav-item dropdown">
+    <a class="nav-link dropdown-toggle nav-parent"
+       href="#"
+       data-bs-toggle="dropdown">
+       Profil
+    </a>
+    <ul class="dropdown-menu">
+        <li><a class="dropdown-item" href="profil.html">Tentang Prodi</a></li>
+        <li><a class="dropdown-item" href="visi-misi.html">Visi & Misi</a></li>
+        <li><a class="dropdown-item" href="struktur.html">Struktur Organisasi</a></li>
+    </ul>
+</li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="kurikulum.html">Kurikulum</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="dosen.html">Dosen</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link active" href="berita.html">Berita</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="penelitian.html">Penelitian</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="layanan.html">Layanan</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="kontak.html">Kontak</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+    <!-- Main Content -->
+    <main class="container py-5 mt-5">
+        <!-- Header -->
+        <div class="row mb-5">
+            <div class="col-12">
+                <h1 class="fw-bold text-primary">Berita & Kegiatan</h1>
+                <p class="lead">Update terbaru kegiatan, prestasi, dan informasi dari Prodi Sistem Informasi</p>
+            </div>
+        </div>
+
+        <!-- Filter Kategori -->
+        <div class="row mb-4">
+            <div class="col-12">
+                <div class="btn-group flex-wrap" role="group">
+                    <button type="button" class="btn btn-outline-primary active" onclick="filterBerita('all')">Semua</button>
+                    <button type="button" class="btn btn-outline-primary" onclick="filterBerita('prestasi')">Prestasi</button>
+                    <button type="button" class="btn btn-outline-primary" onclick="filterBerita('kegiatan')">Kegiatan</button>
+                    <button type="button" class="btn btn-outline-primary" onclick="filterBerita('seminar')">Seminar</button>
+                    <button type="button" class="btn btn-outline-primary" onclick="filterBerita('pengumuman')">Pengumuman</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Berita Utama -->
+        <div class="row mb-5">
+            <div class="col-lg-8 mb-4 mb-lg-0">
+                <div class="card border-0 shadow-lg">
+                    <div class="card-img-top overflow-hidden">
+                        <img src="https://mercubuana-yogya.ac.id/storage/photos/1/UMBY%20Bergemilang%20Prestasi%20Persembahkan%20949%20Wisudawan%20Sarjana%20dan%20Pascasarjana%20(2)_1698655524.jpeg" 
+                             alt="Wisuda 2025" 
+                             class="img-fluid w-100" 
+                             style="height: 400px; object-fit: cover;">
+                    </div>
+                    <div class="card-body">
+                        <span class="badge bg-primary mb-2">Prestasi</span>
+                        <h2 class="card-title">Wisuda Periode Gasal 2025: 95% Lulusan Prodi SI Sudah Bekerja</h2>
+                        <p class="card-text text-muted">15 Desember 2025 • Oleh: Admin Prodi</p>
+                        <p class="card-text">Program Studi Sistem Informasi berhasil meluluskan 150 mahasiswa pada wisuda periode Gasal 2025. Data menunjukkan bahwa 95% lulusan telah mendapatkan pekerjaan di berbagai perusahaan teknologi terkemuka...</p>
+                        <a href="#" class="btn btn-primary">Baca Selengkapnya</a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Sidebar Berita Terbaru -->
+            <div class="col-lg-4">
+                <div class="card border-0 shadow-sm">
+                    <div class="card-header bg-primary text-white">
+                        <h5 class="mb-0"><i class="bi bi-clock-history me-2"></i>Berita Terbaru</h5>
+                    </div>
+                    <div class="list-group list-group-flush">
+                        <a href="#" class="list-group-item list-group-item-action">
+                            <div class="d-flex w-100 justify-content-between">
+                                <h6 class="mb-1">Workshop Data Science 2025</h6>
+                                <small class="text-muted">3 hari lalu</small>
+                            </div>
+                            <small class="text-muted">Kegiatan</small>
+                        </a>
+                        <a href="#" class="list-group-item list-group-item-action">
+                            <div class="d-flex w-100 justify-content-between">
+                                <h6 class="mb-1">Pengumuman UAS Semester Gasal</h6>
+                                <small class="text-muted">1 minggu lalu</small>
+                            </div>
+                            <small class="text-muted">Pengumuman</small>
+                        </a>
+                        <a href="#" class="list-group-item list-group-item-action">
+                            <div class="d-flex w-100 justify-content-between">
+                                <h6 class="mb-1">Tim SI Juara Hackathon Nasional</h6>
+                                <small class="text-muted">2 minggu lalu</small>
+                            </div>
+                            <small class="text-muted">Prestasi</small>
+                        </a>
+                        <a href="#" class="list-group-item list-group-item-action">
+                            <div class="d-flex w-100 justify-content-between">
+                                <h6 class="mb-1">Kerjasama dengan Google Developer Group</h6>
+                                <small class="text-muted">3 minggu lalu</small>
+                            </div>
+                            <small class="text-muted">Kerjasama</small>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Grid Berita -->
+        <div class="row" id="beritaGrid">
+            <!-- Berita 1 -->
+            <div class="col-md-6 col-lg-4 mb-4 prestasi">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-img-top" style="height: 200px; overflow: hidden;">
+                        <img src="https://images.unsplash.com/photo-1553877522-43269d4ea984?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80" 
+                             alt="Hackathon" 
+                             class="img-fluid w-100 h-100" 
+                             style="object-fit: cover;">
+                    </div>
+                    <div class="card-body">
+                        <span class="badge bg-success mb-2">Prestasi</span>
+                        <h5 class="card-title">Tim Mahasiswa SI Juara 1 Hackathon Nasional 2025</h5>
+                        <p class="card-text text-muted small">10 Desember 2025</p>
+                        <p class="card-text">Tim "Code Warriors" dari Prodi SI berhasil meraih juara 1 dalam kompetisi hackathon nasional dengan solusi AI untuk pendidikan.</p>
+                        <a href="#" class="btn btn-outline-primary btn-sm">Baca Selengkapnya</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Berita 2 -->
+            <div class="col-md-6 col-lg-4 mb-4 seminar">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-img-top" style="height: 200px; overflow: hidden;">
+                        <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80" 
+                             alt="Webinar" 
+                             class="img-fluid w-100 h-100" 
+                             style="object-fit: cover;">
+                    </div>
+                    <div class="card-body">
+                        <span class="badge bg-warning mb-2">Seminar</span>
+                        <h5 class="card-title">Webinar Nasional: "Future of AI in Education"</h5>
+                        <p class="card-text text-muted small">5 Desember 2025</p>
+                        <p class="card-text">Prodi SI menyelenggarakan webinar nasional dengan pembicara dari industri teknologi terkemuka.</p>
+                        <a href="#" class="btn btn-outline-primary btn-sm">Baca Selengkapnya</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Berita 3 -->
+            <div class="col-md-6 col-lg-4 mb-4 kegiatan">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-img-top" style="height: 200px; overflow: hidden;">
+                        <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80" 
+                             alt="Kunjungan Industri" 
+                             class="img-fluid w-100 h-100" 
+                             style="object-fit: cover;">
+                    </div>
+                    <div class="card-body">
+                        <span class="badge bg-info mb-2">Kegiatan</span>
+                        <h5 class="card-title">Kunjungan Industri ke Startup Teknologi Yogyakarta</h5>
+                        <p class="card-text text-muted small">30 November 2025</p>
+                        <p class="card-text">Mahasiswa semester 7 melakukan kunjungan industri ke beberapa startup teknologi di Yogyakarta.</p>
+                        <a href="#" class="btn btn-outline-primary btn-sm">Baca Selengkapnya</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Berita 4 -->
+            <div class="col-md-6 col-lg-4 mb-4 pengumuman">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-img-top" style="height: 200px; overflow: hidden;">
+                        <img src="https://images.unsplash.com/photo-1523580494863-6f3031224c94?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80" 
+                             alt="Pendaftaran" 
+                             class="img-fluid w-100 h-100" 
+                             style="object-fit: cover;">
+                    </div>
+                    <div class="card-body">
+                        <span class="badge bg-danger mb-2">Pengumuman</span>
+                        <h5 class="card-title">Pendaftaran Beasiswa 2026 Dibuka</h5>
+                        <p class="card-text text-muted small">25 November 2025</p>
+                        <p class="card-text">Prodi SI membuka pendaftaran beasiswa prestasi untuk mahasiswa angkatan 2026. Segera daftar!</p>
+                        <a href="#" class="btn btn-outline-primary btn-sm">Baca Selengkapnya</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Pagination -->
+        <nav aria-label="Page navigation" class="mt-5">
+            <ul class="pagination justify-content-center">
+                <li class="page-item disabled">
+                    <a class="page-link" href="#" tabindex="-1">Previous</a>
+                </li>
+                <li class="page-item active"><a class="page-link" href="#">1</a></li>
+                <li class="page-item"><a class="page-link" href="#">2</a></li>
+                <li class="page-item"><a class="page-link" href="#">3</a></li>
+                <li class="page-item">
+                    <a class="page-link" href="#">Next</a>
+                </li>
+            </ul>
+        </nav>
+    </main>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+    <script>
+        // Filter berita
+        function filterBerita(category) {
+            const allBerita = document.querySelectorAll('#beritaGrid > div');
+            const buttons = document.querySelectorAll('.btn-group .btn');
+            
+            // Update active button
+            buttons.forEach(btn => btn.classList.remove('active'));
+            event.target.classList.add('active');
+            
+            // Filter tampilan
+            allBerita.forEach(berita => {
+                if (category === 'all' || berita.classList.contains(category)) {
+                    berita.style.display = 'block';
+                } else {
+                    berita.style.display = 'none';
+                }
+            });
+        }
+    </script>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white pt-5 pb-3">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4 mb-4">
+                    <h5 class="fw-bold mb-3">
+            <img src="https://si.mercubuana-yogya.ac.id/storage/new-logo-prodi-si-umby.webp" 
+                 alt="Logo Prodi SI UMBY"
+                 style="max-height: 50px; width: auto;" 
+                 class="me-2">
+                </i>Sistem Informasi UMBY
+                    </h5>
+                    <p class="text-white-50">Program Studi Sistem Informasi Fakultas Teknologi Informasi Universitas Mercu Buana Yogyakarta</p>
+                    <div class="d-flex gap-3">
+                        <a href="#" class="btn btn-outline-light btn-sm rounded-circle">
+                            <i class="bi bi-facebook"></i>
+                        </a>
+                        <a href="#" class="btn btn-outline-light btn-sm rounded-circle">
+                            <i class="bi bi-instagram"></i>
+                        </a>
+                        <a href="#" class="btn btn-outline-light btn-sm rounded-circle">
+                            <i class="bi bi-youtube"></i>
+                        </a>
+                        <a href="#" class="btn btn-outline-light btn-sm rounded-circle">
+                            <i class="bi bi-linkedin"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-6">
+                    <h6 class="fw-bold mb-3">Menu Utama</h6>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="profil.html" class="text-white-50 text-decoration-none">Profil</a></li>
+                        <li class="mb-2"><a href="kurikulum.html" class="text-white-50 text-decoration-none">Kurikulum</a></li>
+                        <li class="mb-2"><a href="dosen.html" class="text-white-50 text-decoration-none">Dosen</a></li>
+                        <li class="mb-2"><a href="berita.html" class="text-white-50 text-decoration-none">Berita</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h6 class="fw-bold mb-3">Layanan</h6>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="penelitian.html" class="text-white-50 text-decoration-none">Penelitian</a></li>
+                        <li class="mb-2"><a href="layanan.html" class="text-white-50 text-decoration-none">Dokumen & SOP</a></li>
+                        <li class="mb-2"><a href="kontak.html" class="text-white-50 text-decoration-none">FAQ</a></li>
+                        <li class="mb-2"><a href="kontak.html" class="text-white-50 text-decoration-none">Kontak</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-12">
+                    <h6 class="fw-bold mb-3">Kontak Kami</h6>
+                    <ul class="list-unstyled text-white-50">
+                        <li class="mb-2">
+                            <i class="bi bi-geo-alt-fill me-2"></i>
+                            Jl. Wates Km. 10, Yogyakarta
+                        </li>
+                        <li class="mb-2">
+                            <i class="bi bi-telephone-fill me-2"></i>
+                            (0274) 6498212
+                        </li>
+                        <li class="mb-2">
+                            <i class="bi bi-envelope-fill me-2"></i>
+                            si@mercubuana-yogya.ac.id
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <hr class="my-4 bg-white opacity-25">
+            <div class="text-center text-white-50">
+                <p class="mb-0">&copy; 2026 Program Studi Sistem Informasi UMBY. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="backToTop" class="btn btn-primary rounded-circle shadow position-fixed bottom-0 end-0 m-4" style="width: 50px; height: 50px; display: none;">
+        <i class="bi bi-arrow-up"></i>
+    </button>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>

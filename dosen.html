@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dosen - Prodi Sistem Informasi UMB</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="page-inner">
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-light fixed-top navbar-inner">
+
+    <div class="container">
+        <a class="navbar-brand d-flex align-items-center" href="index.html">
+            <!-- Logo dari URL -->
+            <img src="https://si.mercubuana-yogya.ac.id/storage/new-logo-prodi-si-umby.webp" 
+                 alt="Logo Prodi SI UMBY" 
+     style="max-height: 40px; width: auto;" 
+     class="me-2">
+            <span class="fw-bold">Sistem Informasi</span>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item">
+                    <a class="nav-link" href="index.html">Beranda</a>
+                </li>
+<li class="nav-item dropdown">
+    <a class="nav-link dropdown-toggle nav-parent"
+       href="#"
+       data-bs-toggle="dropdown">
+       Profil
+    </a>
+    <ul class="dropdown-menu">
+        <li><a class="dropdown-item" href="profil.html">Tentang Prodi</a></li>
+        <li><a class="dropdown-item" href="visi-misi.html">Visi & Misi</a></li>
+        <li><a class="dropdown-item" href="struktur.html">Struktur Organisasi</a></li>
+    </ul>
+</li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="kurikulum.html">Kurikulum</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link active" href="dosen.html">Dosen</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="berita.html">Berita</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="penelitian.html">Penelitian</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="layanan.html">Layanan</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="kontak.html">Kontak</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+    <main class="container py-5 mt-5">
+        <h1 class="mb-4">Dosen Prodi Sistem Informasi</h1>
+        <p class="lead mb-5">Tim dosen berkualifikasi yang mendukung tercapainya tujuan pendidikan.</p>
+
+        <!-- Filter Dosen -->
+        <div class="row mb-4">
+            <div class="col-12">
+                <div class="btn-group" role="group">
+                    <button type="button" class="btn btn-outline-primary active" onclick="filterDosen('all')">Semua</button>
+                    <button type="button" class="btn btn-outline-primary" onclick="filterDosen('dosen-tetap')">Dosen Tetap</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Daftar Dosen -->
+        <div class="row" id="dosen-list">
+            <!-- Dosen 1 -->
+            <div class="col-md-6 col-lg-4 mb-4 dosen-tetap">
+                <div class="card h-100">
+                    <div class="card-img-top text-center py-4 bg-light">
+                        <img src="images/IRFAN.png" alt="Irfan Pratama, S.Kom., M.Eng., MCE. MCF." class="rounded-circle" width="120" height="120" onerror="this.src='https://via.placeholder.com/120/007bff/ffffff?text=AY'">
+                    </div>
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Irfan Pratama, S.Kom., M.Eng., MCE. MCF.</h5>
+                        <p class="text-muted">Wakil Dekan</p>
+                        <p class="card-text">Bidang Keahlian: Web Development, Database Systems, Software Engineering</p>
+                        <div class="mb-3">
+                            <span class="badge bg-primary">S3</span>
+                            <span class="badge bg-success">Dosen Tetap</span>
+                            <span class="badge bg-warning">Sertifikasi IT</span>
+                        </div>
+                        <a href="mailto:albert@mercubuana-yogya.ac.id" class="btn btn-sm btn-outline-primary">
+                            <i class="bi bi-envelope"></i> Email
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Dosen 2 -->
+            <div class="col-md-6 col-lg-4 mb-4 dosen-tetap">
+                <div class="card h-100">
+                    <div class="card-img-top text-center py-4 bg-light">
+                        <img src="images/PWS.png" alt="Putry Wahyu Setyaningsih, S.Kom., M.Kom., MTA., MCE., MCF." class="rounded-circle" width="120" height="120" onerror="this.src='https://via.placeholder.com/120/28a745/ffffff?text=OS'">
+                    </div>
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Putry Wahyu Setyaningsih, S.Kom., M.Kom., MTA., MCE., MCF.</h5>
+                        <p class="text-muted">Kaprodi Sistem Informasi</p>
+                        <p class="card-text">Bidang Keahlian: Network Security, Cloud Computing, Data Science</p>
+                        <div class="mb-3">
+                            <span class="badge bg-primary">S2</span>
+                            <span class="badge bg-success">Dosen Tetap</span>
+                            <span class="badge bg-info">CCNA Certified</span>
+                        </div>
+                        <a href="mailto:ozzi@mercubuana-yogya.ac.id" class="btn btn-sm btn-outline-primary">
+                            <i class="bi bi-envelope"></i> Email
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Dosen 3 -->
+            <div class="col-md-6 col-lg-4 mb-4 dosen-tetap">
+                <div class="card h-100">
+                    <div class="card-img-top text-center py-4 bg-light">
+                        <img src="images/PUTRI.png" alt="Dr. Ir. Putri Taqwa Prasetyaningrum, S.T., M.T., MCE., MCF." class="rounded-circle" width="120" height="120" onerror="this.src='https://via.placeholder.com/120/28a745/ffffff?text=OS'">
+                    </div>
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Dr. Ir. Putri Taqwa Prasetyaningrum, S.T., M.T., MCE., MCF.</h5>
+                        <p class="text-muted">Sekretaris Prodi Sistem Informasi</p>
+                        <p class="card-text">Bidang Keahlian: Network Security, Cloud Computing, Data Science</p>
+                        <div class="mb-3">
+                            <span class="badge bg-primary">S3</span>
+                            <span class="badge bg-success">Dosen Tetap</span>
+                            <span class="badge bg-info">CCNA Certified</span>
+                        </div>
+                        <a href="mailto:ozzi@mercubuana-yogya.ac.id" class="btn btn-sm btn-outline-primary">
+                            <i class="bi bi-envelope"></i> Email
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+<!-- Dosen 4 -->
+            <div class="col-md-6 col-lg-4 mb-4 dosen-tetap">
+                <div class="card h-100">
+                    <div class="card-img-top text-center py-4 bg-light">
+                        <img src="images/ALBERT.png" alt="Albert Yakobus Chandra, S.Kom., M.Eng., MTA., MCE., MCF." class="rounded-circle" width="120" height="120" onerror="this.src='https://via.placeholder.com/120/28a745/ffffff?text=OS'">
+                    </div>
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Albert Yakobus Chandra, S.Kom., M.Eng., MTA., MCE., MCF.</h5>
+                        <p class="text-muted">Dosen Prodi Sistem Informasi</p>
+                        <p class="card-text">Bidang Keahlian: Web Development, Database Systems, Software Engineering</p>
+                        <div class="mb-3">
+                            <span class="badge bg-primary">S2</span>
+                            <span class="badge bg-success">Dosen Tetap</span>
+                            <span class="badge bg-info">CCNA Certified</span>
+                        </div>
+                        <a href="mailto:ozzi@mercubuana-yogya.ac.id" class="btn btn-sm btn-outline-primary">
+                            <i class="bi bi-envelope"></i> Email
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+<!-- Dosen 5 -->
+            <div class="col-md-6 col-lg-4 mb-4 dosen-tetap">
+                <div class="card h-100">
+                    <div class="card-img-top text-center py-4 bg-light">
+                        <img src="images/ANIEF.png" alt="Anief Fauzan Rozi, S.Kom., M.Eng., MCE., MCF." class="rounded-circle" width="120" height="120" onerror="this.src='https://via.placeholder.com/120/28a745/ffffff?text=OS'">
+                    </div>
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Anief Fauzan Rozi, S.Kom., M.Eng., MCE., MCF.</h5>
+                        <p class="text-muted">Dosen Prodi Sistem Informasi</p>
+                        <p class="card-text">Bidang Keahlian: Network Security, Cloud Computing, Data Science</p>
+                        <div class="mb-3">
+                            <span class="badge bg-primary">S2</span>
+                            <span class="badge bg-success">Dosen Tetap</span>
+                            <span class="badge bg-info">CCNA Certified</span>
+                        </div>
+                        <a href="mailto:ozzi@mercubuana-yogya.ac.id" class="btn btn-sm btn-outline-primary">
+                            <i class="bi bi-envelope"></i> Email
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+<!-- Dosen 6 -->
+            <div class="col-md-6 col-lg-4 mb-4 dosen-tetap">
+                <div class="card h-100">
+                    <div class="card-img-top text-center py-4 bg-light">
+                        <img src="images/OZZI.jpeg" alt="Ozzi Suria, S.T., M.T." class="rounded-circle" width="120" height="120" onerror="this.src='https://via.placeholder.com/120/28a745/ffffff?text=OS'">
+                    </div>
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Ozzi Suria, S.T., M.T.</h5>
+                        <p class="text-muted">Dosen Prodi Sistem Informasi</p>
+                        <p class="card-text">Bidang Keahlian: Web Development, Database Systems, Software Engineering</p>
+                        <div class="mb-3">
+                            <span class="badge bg-primary">S2</span>
+                            <span class="badge bg-success">Dosen Tetap</span>
+                            <span class="badge bg-info">CCNA Certified</span>
+                        </div>
+                        <a href="mailto:ozzi@mercubuana-yogya.ac.id" class="btn btn-sm btn-outline-primary">
+                            <i class="bi bi-envelope"></i> Email
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tambahkan dosen lainnya -->
+        </div>
+
+        <!-- Tridharma Section -->
+        <div class="row mt-5">
+            <div class="col-12">
+                <h3 class="border-bottom pb-2">Portofolio Tridharma</h3>
+                <div class="accordion" id="accordionTridharma">
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#pendidikan">
+                                Pendidikan & Pengajaran
+                            </button>
+                        </h2>
+                        <div id="pendidikan" class="accordion-collapse collapse show" data-bs-parent="#accordionTridharma">
+                            <div class="accordion-body">
+                                <ul>
+                                    <li>Pengembangan kurikulum berbasis OBE</li>
+                                    <li>Modul pembelajaran digital interaktif</li>
+                                    <li>Workshop metode pembelajaran inovatif</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#penelitian">
+                                Penelitian & Publikasi
+                            </button>
+                        </h2>
+                        <div id="penelitian" class="accordion-collapse collapse" data-bs-parent="#accordionTridharma">
+                            <div class="accordion-body">
+                                <ul>
+                                    <li>Penelitian kolaboratif dengan industri</li>
+                                    <li>Publikasi di jurnal nasional dan internasional</li>
+                                    <li>Hak paten dan produk inovatif</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#pengabdian">
+                                Pengabdian Masyarakat
+                            </button>
+                        </h2>
+                        <div id="pengabdian" class="accordion-collapse collapse" data-bs-parent="#accordionTridharma">
+                            <div class="accordion-body">
+                                <ul>
+                                    <li>Pelatihan teknologi untuk UMKM</li>
+                                    <li>Implementasi sistem informasi desa</li>
+                                    <li>Konsultasi IT untuk organisasi non-profit</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        // Filter dosen berdasarkan kategori
+        function filterDosen(category) {
+            const allDosen = document.querySelectorAll('#dosen-list > div');
+            const buttons = document.querySelectorAll('.btn-group .btn');
+            
+            // Update active button
+            buttons.forEach(btn => btn.classList.remove('active'));
+            event.target.classList.add('active');
+            
+            // Filter tampilan
+            allDosen.forEach(dosen => {
+                if (category === 'all' || dosen.classList.contains(category)) {
+                    dosen.style.display = 'block';
+                } else {
+                    dosen.style.display = 'none';
+                }
+            });
+        }
+    </script>
+
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white pt-5 pb-3">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4 mb-4">
+                    <h5 class="fw-bold mb-3">
+            <img src="https://si.mercubuana-yogya.ac.id/storage/new-logo-prodi-si-umby.webp" 
+                 alt="Logo Prodi SI UMBY"
+                 style="max-height: 50px; width: auto;" 
+                 class="me-2">
+                </i>Sistem Informasi UMBY
+                    </h5>
+                    <p class="text-white-50">Program Studi Sistem Informasi Fakultas Teknologi Informasi Universitas Mercu Buana Yogyakarta</p>
+                    <div class="d-flex gap-3">
+                        <a href="#" class="btn btn-outline-light btn-sm rounded-circle">
+                            <i class="bi bi-facebook"></i>
+                        </a>
+                        <a href="#" class="btn btn-outline-light btn-sm rounded-circle">
+                            <i class="bi bi-instagram"></i>
+                        </a>
+                        <a href="#" class="btn btn-outline-light btn-sm rounded-circle">
+                            <i class="bi bi-youtube"></i>
+                        </a>
+                        <a href="#" class="btn btn-outline-light btn-sm rounded-circle">
+                            <i class="bi bi-linkedin"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-6">
+                    <h6 class="fw-bold mb-3">Menu Utama</h6>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="profil.html" class="text-white-50 text-decoration-none">Profil</a></li>
+                        <li class="mb-2"><a href="kurikulum.html" class="text-white-50 text-decoration-none">Kurikulum</a></li>
+                        <li class="mb-2"><a href="dosen.html" class="text-white-50 text-decoration-none">Dosen</a></li>
+                        <li class="mb-2"><a href="berita.html" class="text-white-50 text-decoration-none">Berita</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h6 class="fw-bold mb-3">Layanan</h6>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="penelitian.html" class="text-white-50 text-decoration-none">Penelitian</a></li>
+                        <li class="mb-2"><a href="layanan.html" class="text-white-50 text-decoration-none">Dokumen & SOP</a></li>
+                        <li class="mb-2"><a href="kontak.html" class="text-white-50 text-decoration-none">FAQ</a></li>
+                        <li class="mb-2"><a href="kontak.html" class="text-white-50 text-decoration-none">Kontak</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-12">
+                    <h6 class="fw-bold mb-3">Kontak Kami</h6>
+                    <ul class="list-unstyled text-white-50">
+                        <li class="mb-2">
+                            <i class="bi bi-geo-alt-fill me-2"></i>
+                            Jl. Wates Km. 10, Yogyakarta
+                        </li>
+                        <li class="mb-2">
+                            <i class="bi bi-telephone-fill me-2"></i>
+                            (0274) 6498212
+                        </li>
+                        <li class="mb-2">
+                            <i class="bi bi-envelope-fill me-2"></i>
+                            si@mercubuana-yogya.ac.id
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <hr class="my-4 bg-white opacity-25">
+            <div class="text-center text-white-50">
+                <p class="mb-0">&copy; 2026 Program Studi Sistem Informasi UMBY. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="backToTop" class="btn btn-primary rounded-circle shadow position-fixed bottom-0 end-0 m-4" style="width: 50px; height: 50px; display: none;">
+        <i class="bi bi-arrow-up"></i>
+    </button>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>

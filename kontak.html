@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontak & Informasi - Prodi SI UMB</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="page-inner">
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-light fixed-top navbar-inner">
+
+    <div class="container">
+        <a class="navbar-brand d-flex align-items-center" href="index.html">
+            <!-- Logo dari URL -->
+            <img src="https://si.mercubuana-yogya.ac.id/storage/new-logo-prodi-si-umby.webp" 
+                 alt="Logo Prodi SI UMBY" 
+     style="max-height: 40px; width: auto;" 
+     class="me-2">
+            <span class="fw-bold">Sistem Informasi</span>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item">
+                    <a class="nav-link" href="index.html">Beranda</a>
+                </li>
+<li class="nav-item dropdown">
+    <a class="nav-link dropdown-toggle nav-parent"
+       href="#"
+       data-bs-toggle="dropdown">
+       Profil
+    </a>
+    <ul class="dropdown-menu">
+        <li><a class="dropdown-item" href="profil.html">Tentang Prodi</a></li>
+        <li><a class="dropdown-item" href="visi-misi.html">Visi & Misi</a></li>
+        <li><a class="dropdown-item" href="struktur.html">Struktur Organisasi</a></li>
+    </ul>
+</li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="kurikulum.html">Kurikulum</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="dosen.html">Dosen</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="berita.html">Berita</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="penelitian.html">Penelitian</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="layanan.html">Layanan</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link active" href="kontak.html">Kontak</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+    <main class="container py-5 mt-5">
+        <h1 class="mb-4">Kontak & Informasi</h1>
+        <p class="lead mb-5">Hubungi kami untuk informasi lebih lanjut tentang Program Studi Sistem Informasi.</p>
+
+        <div class="row">
+            <!-- Informasi Kontak -->
+            <div class="col-md-5">
+                <div class="card mb-4">
+                    <div class="card-header bg-primary text-white">
+                        <h5 class="mb-0"><i class="bi bi-geo-alt"></i> Alamat & Kontak</h5>
+                    </div>
+                    <div class="card-body">
+                        <address>
+                            <strong>Program Studi Sistem Informasi</strong><br>
+                            Fakultas Teknologi Informasi<br>
+                            Universitas Mercu Buana Yogyakarta<br>
+                            Jl. Raya Jogja - Solo KM. 15<br>
+                            Yogyakarta 55584
+                        </address>
+                        <hr>
+                        <p><i class="bi bi-telephone"></i> <strong>Telepon:</strong> (0274) 1234567</p>
+                        <p><i class="bi bi-envelope"></i> <strong>Email:</strong> si@mercubuana-yogya.ac.id</p>
+                        <p><i class="bi bi-globe"></i> <strong>Website:</strong> si.mercubuana-yogya.ac.id</p>
+                        <hr>
+                        <h6>Jam Operasional:</h6>
+                        <p>Senin - Jumat: 08:00 - 16:00 WIB<br>
+                        Sabtu: 08:00 - 12:00 WIB</p>
+                    </div>
+                </div>
+
+                <!-- Peta Lokasi -->
+                <div class="card">
+                    <div class="card-header bg-success text-white">
+                        <h5 class="mb-0"><i class="bi bi-map"></i> Lokasi Kampus</h5>
+                    </div>
+                    <div class="card-body p-0">
+                        <div class="ratio ratio-16x9">
+                            <iframe 
+                                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3953.2013077984354!2d110.40647497500897!3d-7.77311599222697!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e7a599a0272f5ad%3A0x6c246567378d5c98!2sUniversitas%20Mercu%20Buana%20Yogyakarta!5e0!3m2!1sid!2sid!4v1698765432100!5m2!1sid!2sid" 
+                                style="border:0;" 
+                                allowfullscreen="" 
+                                loading="lazy">
+                            </iframe>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Form Kontak -->
+            <div class="col-md-7">
+                <div class="card">
+                    <div class="card-header bg-warning text-dark">
+                        <h5 class="mb-0"><i class="bi bi-send"></i> Kirim Pesan</h5>
+                    </div>
+                    <div class="card-body">
+                        <form id="contactForm">
+                            <div class="row mb-3">
+                                <div class="col-md-6">
+                                    <label for="name" class="form-label">Nama Lengkap *</label>
+                                    <input type="text" class="form-control" id="name" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="email" class="form-label">Email *</label>
+                                    <input type="email" class="form-control" id="email" required>
+                                </div>
+                            </div>
+                            <div class="mb-3">
+                                <label for="category" class="form-label">Kategori *</label>
+                                <select class="form-select" id="category" required>
+                                    <option value="">Pilih kategori...</option>
+                                    <option value="info">Informasi Prodi</option>
+                                    <option value="pendaftaran">Pendaftaran Mahasiswa Baru</option>
+                                    <option value="akademik">Masalah Akademik</option>
+                                    <option value="kerjasama">Kerjasama & Partnership</option>
+                                    <option value="lainnya">Lainnya</option>
+                                </select>
+                            </div>
+                            <div class="mb-3">
+                                <label for="message" class="form-label">Pesan *</label>
+                                <textarea class="form-control" id="message" rows="5" required></textarea>
+                            </div>
+                            <div class="mb-3 form-check">
+                                <input type="checkbox" class="form-check-input" id="newsletter">
+                                <label class="form-check-label" for="newsletter">Ingin menerima newsletter informasi Prodi</label>
+                            </div>
+                            <button type="submit" class="btn btn-primary">
+                                <i class="bi bi-send"></i> Kirim Pesan
+                            </button>
+                        </form>
+                    </div>
+                </div>
+
+                <!-- Kontak Cepat -->
+                <div class="row mt-4 g-3">
+                    <div class="col-sm-6">
+                        <div class="card text-center h-100">
+                            <div class="card-body">
+                                <i class="bi bi-whatsapp fs-1 text-success mb-3"></i>
+                                <h6>WhatsApp</h6>
+                                <p class="small">+62 812-3456-7890</p>
+                                <a href="https://wa.me/6281234567890" class="
+btn btn-success btn-sm" target="_blank">Chat Sekarang</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-sm-6">
+                        <div class="card text-center h-100">
+                            <div class="card-body">
+                                <i class="bi bi-facebook fs-1 text-primary mb-3"></i>
+                                <h6>Facebook</h6>
+                                <p class="small">Prodi Sistem Informasi UMBY</p>
+                                <a href="https://www.facebook.com/ProdiSIUMBY" class="btn btn-primary btn-sm" target="_blank">Kunjungi Halaman</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </main>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+    <!-- Footer -->
+    <footer class="bg-dark text-white pt-5 pb-3">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4 mb-4">
+                    <h5 class="fw-bold mb-3">
+            <img src="https://si.mercubuana-yogya.ac.id/storage/new-logo-prodi-si-umby.webp" 
+                 alt="Logo Prodi SI UMBY"
+                 style="max-height: 50px; width: auto;" 
+                 class="me-2">
+                </i>Sistem Informasi UMBY
+                    </h5>
+                    <p class="text-white-50">Program Studi Sistem Informasi Fakultas Teknologi Informasi Universitas Mercu Buana Yogyakarta</p>
+                    <div class="d-flex gap-3">
+                        <a href="#" class="btn btn-outline-light btn-sm rounded-circle">
+                            <i class="bi bi-facebook"></i>
+                        </a>
+                        <a href="#" class="btn btn-outline-light btn-sm rounded-circle">
+                            <i class="bi bi-instagram"></i>
+                        </a>
+                        <a href="#" class="btn btn-outline-light btn-sm rounded-circle">
+                            <i class="bi bi-youtube"></i>
+                        </a>
+                        <a href="#" class="btn btn-outline-light btn-sm rounded-circle">
+                            <i class="bi bi-linkedin"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-6">
+                    <h6 class="fw-bold mb-3">Menu Utama</h6>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="profil.html" class="text-white-50 text-decoration-none">Profil</a></li>
+                        <li class="mb-2"><a href="kurikulum.html" class="text-white-50 text-decoration-none">Kurikulum</a></li>
+                        <li class="mb-2"><a href="dosen.html" class="text-white-50 text-decoration-none">Dosen</a></li>
+                        <li class="mb-2"><a href="berita.html" class="text-white-50 text-decoration-none">Berita</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h6 class="fw-bold mb-3">Layanan</h6>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="penelitian.html" class="text-white-50 text-decoration-none">Penelitian</a></li>
+                        <li class="mb-2"><a href="layanan.html" class="text-white-50 text-decoration-none">Dokumen & SOP</a></li>
+                        <li class="mb-2"><a href="kontak.html" class="text-white-50 text-decoration-none">FAQ</a></li>
+                        <li class="mb-2"><a href="kontak.html" class="text-white-50 text-decoration-none">Kontak</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-12">
+                    <h6 class="fw-bold mb-3">Kontak Kami</h6>
+                    <ul class="list-unstyled text-white-50">
+                        <li class="mb-2">
+                            <i class="bi bi-geo-alt-fill me-2"></i>
+                            Jl. Wates Km. 10, Yogyakarta
+                        </li>
+                        <li class="mb-2">
+                            <i class="bi bi-telephone-fill me-2"></i>
+                            (0274) 6498212
+                        </li>
+                        <li class="mb-2">
+                            <i class="bi bi-envelope-fill me-2"></i>
+                            si@mercubuana-yogya.ac.id
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <hr class="my-4 bg-white opacity-25">
+            <div class="text-center text-white-50">
+                <p class="mb-0">&copy; 2026 Program Studi Sistem Informasi UMBY. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="backToTop" class="btn btn-primary rounded-circle shadow position-fixed bottom-0 end-0 m-4" style="width: 50px; height: 50px; display: none;">
+        <i class="bi bi-arrow-up"></i>
+    </button>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>

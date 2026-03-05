@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profil Prodi - Sistem Informasi UMBY</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="page-inner">
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-light fixed-top navbar-inner">
+
+    <div class="container">
+        <a class="navbar-brand d-flex align-items-center" href="index.html">
+            <!-- Logo dari URL -->
+            <img src="https://si.mercubuana-yogya.ac.id/storage/new-logo-prodi-si-umby.webp" 
+                 alt="Logo Prodi SI UMBY" 
+     style="max-height: 40px; width: auto;" 
+     class="me-2">
+            <span class="fw-bold">Sistem Informasi</span>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item">
+                    <a class="nav-link" href="index.html">Beranda</a>
+                </li>
+<li class="nav-item dropdown">
+    <a class="nav-link dropdown-toggle nav-parent"
+       href="#"
+       data-bs-toggle="dropdown">
+       Profil
+    </a>
+    <ul class="dropdown-menu">
+        <li><a class="dropdown-item" href="profil.html">Tentang Prodi</a></li>
+        <li><a class="dropdown-item" href="visi-misi.html">Visi & Misi</a></li>
+        <li><a class="dropdown-item" href="struktur.html">Struktur Organisasi</a></li>
+    </ul>
+</li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="kurikulum.html">Kurikulum</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="dosen.html">Dosen</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="berita.html">Berita</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="penelitian.html">Penelitian</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="layanan.html">Layanan</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="kontak.html">Kontak</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+    <!-- Breadcrumb -->
+    <section class="bg-light py-4">
+        <div class="container">
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb mb-0">
+                    <li class="breadcrumb-item"><a href="index.html" class="text-decoration-none">Beranda</a></li>
+                    <li class="breadcrumb-item active">Profil</li>
+                </ol>
+            </nav>
+        </div>
+    </section>
+
+    <!-- Page Header -->
+    <section class="py-5 bg-primary text-white">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-8">
+                    <h1 class="display-4 fw-bold mb-3">Tentang Program Studi</h1>
+                    <p class="lead mb-0">Mengenal lebih dekat Program Studi Sistem Informasi Universitas Mercu Buana Yogyakarta</p>
+                </div>
+                <div class="col-lg-4 text-end d-none d-lg-block">
+            <img src="https://si.mercubuana-yogya.ac.id/storage/new-logo-prodi-si-umby.webp" 
+                 alt="Logo Prodi SI UMBY"
+                 style="max-height: 150px; width: auto;" 
+                 class="me-2">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8">
+                    <!-- Sejarah -->
+                    <div class="mb-5">
+                        <h2 class="fw-bold mb-4">
+                            <i class="bi bi-clock-history text-primary me-2"></i>Sejarah Singkat
+                        </h2>
+                        <div class="card border-0 shadow-sm">
+                            <div class="card-body p-4">
+                                <p class="text-muted mb-3">
+                                    Program Studi Sistem Informasi Fakultas Teknologi Informasi Universitas Mercu Buana Yogyakarta didirikan pada tahun 2010 sebagai respons terhadap kebutuhan industri akan tenaga profesional di bidang teknologi informasi yang semakin meningkat.
+                                </p>
+                                <p class="text-muted mb-3">
+                                    Sejak berdiri, Prodi Sistem Informasi terus berkomitmen untuk menghasilkan lulusan yang kompeten, inovatif, dan berintegritas. Dengan didukung oleh dosen-dosen berkualitas dan fasilitas yang memadai, Prodi SI UMBY telah meluluskan ratusan alumni yang tersebar di berbagai industri dan instansi pemerintahan.
+                                </p>
+                                <p class="text-muted mb-0">
+                                    Saat ini, Program Studi Sistem Informasi telah terakreditasi dan terus mengembangkan kurikulum yang relevan dengan kebutuhan industri 4.0 dan society 5.0, serta aktif dalam kegiatan penelitian dan pengabdian kepada masyarakat.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Visi & Misi -->
+                    <div class="mb-5">
+                        <h2 class="fw-bold mb-4">
+                            <i class="bi bi-eye text-primary me-2"></i>Visi & Misi
+                        </h2>
+                        
+                        <div class="card border-0 shadow-sm mb-4">
+                            <div class="card-header bg-primary text-white">
+                                <h5 class="mb-0"><i class="bi bi-bullseye me-2"></i>Visi</h5>
+                            </div>
+                            <div class="card-body p-4">
+                                <p class="mb-0 text-muted fst-italic">
+                                    "Menjadi Program Studi Sistem Informasi yang unggul, inovatif, dan berdaya saing global dalam menghasilkan lulusan yang kompeten di bidang teknologi informasi dan sistem informasi pada tahun 2030."
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="card border-0 shadow-sm">
+                            <div class="card-header bg-success text-white">
+                                <h5 class="mb-0"><i class="bi bi-rocket me-2"></i>Misi</h5>
+                            </div>
+                            <div class="card-body p-4">
+                                <ol class="text-muted mb-0">
+                                    <li class="mb-3">Menyelenggarakan pendidikan tinggi berkualitas di bidang sistem informasi yang berbasis teknologi terkini dan kebutuhan industri.</li>
+                                    <li class="mb-3">Melaksanakan penelitian dan pengembangan di bidang sistem informasi yang inovatif dan bermanfaat bagi masyarakat.</li>
+                                    <li class="mb-3">Melakukan pengabdian kepada masyarakat melalui penerapan ilmu pengetahuan dan teknologi informasi.</li>
+                                    <li class="mb-3">Membangun kerjasama dengan industri, pemerintah, dan institusi pendidikan lainnya untuk meningkatkan kualitas lulusan.</li>
+                                    <li class="mb-0">Membentuk karakter mahasiswa yang berintegritas, profesional, dan memiliki jiwa entrepreneurship.</li>
+                                </ol>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Tujuan -->
+                    <div class="mb-5">
+                        <h2 class="fw-bold mb-4">
+                            <i class="bi bi-flag text-primary me-2"></i>Tujuan Program Studi
+                        </h2>
+                        <div class="card border-0 shadow-sm">
+                            <div class="card-body p-4">
+                                <div class="row g-3">
+                                    <div class="col-12">
+                                        <div class="d-flex">
+                                            <div class="flex-shrink-0">
+                                                <div class="bg-primary text-white rounded-circle d-flex align-items-center justify-content-center" style="width: 40px; height: 40px;">
+                                                    <strong>1</strong>
+                                                </div>
+                                            </div>
+                                            <div class="flex-grow-1 ms-3">
+                                                <p class="text-muted mb-0">Menghasilkan lulusan yang kompeten di bidang sistem informasi dengan kemampuan analisis, perancangan, implementasi, dan pengelolaan sistem informasi.</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="col-12">
+                                        <div class="d-flex">
+                                            <div class="flex-shrink-0">
+                                                <div class="bg-primary text-white rounded-circle d-flex align-items-center justify-content-center" style="width: 40px; height: 40px;">
+                                                    <strong>2</strong>
+                                                </div>
+                                            </div>
+                                            <div class="flex-grow-1 ms-3">
+                                                <p class="text-muted mb-0">Mengembangkan penelitian dan inovasi di bidang sistem informasi yang dapat memberikan kontribusi bagi pengembangan ilmu pengetahuan dan teknologi.</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="col-12">
+                                        <div class="d-flex">
+                                            <div class="flex-shrink-0">
+                                                <div class="bg-primary text-white rounded-circle d-flex align-items-center justify-content-center" style="width: 40px; height: 40px;">
+                                                    <strong>3</strong>
+                                                </div>
+                                            </div>
+                                            <div class="flex-grow-1 ms-3">
+                                                <p class="text-muted mb-0">Memberikan pengabdian kepada masyarakat melalui penerapan teknologi informasi untuk meningkatkan kesejahteraan masyarakat.</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="col-12">
+                                        <div class="d-flex">
+                                            <div class="flex-shrink-0">
+                                                <div class="bg-primary text-white rounded-circle d-flex align-items-center justify-content-center" style="width: 40px; height: 40px;">
+                                                    <strong>4</strong>
+                                                </div>
+                                            </div>
+                                            <div class="flex-grow-1 ms-3">
+                                                <p class="text-muted mb-0">Membangun kemitraan strategis dengan industri dan institusi untuk mendukung pengembangan kompetensi mahasiswa dan peningkatan kualitas pembelajaran.</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Kompetensi Lulusan -->
+                    <div class="mb-5">
+                        <h2 class="fw-bold mb-4">
+                            <i class="bi bi-award text-primary me-2"></i>Kompetensi Lulusan
+                        </h2>
+                        <p class="text-muted mb-4">Lulusan Program Studi Sistem Informasi dibekali dengan kompetensi:</p>
+                        
+                        <div class="row g-3">
+                            <div class="col-md-6">
+                                <div class="card border-0 bg-primary bg-opacity-10 h-100">
+                                    <div class="card-body">
+                                        <div class="d-flex align-items-start">
+                                            <i class="bi bi-check-circle-fill text-primary fs-4 me-3"></i>
+                                            <div>
+                                                <h6 class="fw-bold mb-2">Analisis Sistem</h6>
+                                                <p class="text-muted small mb-0">Kemampuan menganalisis kebutuhan bisnis dan merancang solusi sistem informasi yang tepat</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="card border-0 bg-success bg-opacity-10 h-100">
+                                    <div class="card-body">
+                                        <div class="d-flex align-items-start">
+                                            <i class="bi bi-check-circle-fill text-success fs-4 me-3"></i>
+                                            <div>
+                                                <h6 class="fw-bold mb-2">Pemrograman</h6>
+                                                <p class="text-muted small mb-0">Menguasai berbagai bahasa pemrograman dan framework untuk pengembangan aplikasi</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="card border-0 bg-warning bg-opacity-10 h-100">
+                                    <div class="card-body">
+                                        <div class="d-flex align-items-start">
+                                            <i class="bi bi-check-circle-fill text-warning fs-4 me-3"></i>
+                                            <div>
+                                                <h6 class="fw-bold mb-2">Database Management</h6>
+                                                <p class="text-muted small mb-0">Kemampuan merancang, mengelola, dan mengoptimalkan basis data</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="card border-0 bg-danger bg-opacity-10 h-100">
+                                    <div class="card-body">
+                                        <div class="d-flex align-items-start">
+                                            <i class="bi bi-check-circle-fill text-danger fs-4 me-3"></i>
+                                            <div>
+                                                <h6 class="fw-bold mb-2">Project Management</h6>
+                                                <p class="text-muted small mb-0">Mengelola proyek IT dengan metodologi dan tools modern</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Sidebar -->
+                <div class="col-lg-4">
+                    <div class="sticky-top" style="top: 100px;">
+                        
+                        <!-- Quick Info -->
+                        <div class="card border-0 shadow-sm mb-4">
+                            <div class="card-header bg-primary text-white">
+                                <h5 class="mb-0"><i class="bi bi-info-circle me-2"></i>Informasi</h5>
+                            </div>
+                            <div class="card-body">
+                                <ul class="list-unstyled mb-0">
+                                    <li class="mb-3 pb-3 border-bottom">
+                                        <div class="d-flex align-items-start">
+                                            <i class="bi bi-calendar-check text-primary me-3 fs-5"></i>
+                                            <div>
+                                                <small class="text-muted d-block">Tahun Berdiri</small>
+                                                <strong>2010</strong>
+                                            </div>
+                                        </div>
+                                    </li>
+                                    <li class="mb-3 pb-3 border-bottom">
+                                        <div class="d-flex align-items-start">
+                                            <i class="bi bi-award text-success me-3 fs-5"></i>
+                                            <div>
+                                                <small class="text-muted d-block">Akreditasi</small>
+                                                <strong>B (Baik Sekali)</strong>
+                                            </div>
+                                        </div>
+                                    </li>
+                                    <li class="mb-3 pb-3 border-bottom">
+                                        <div class="d-flex align-items-start">
+                                            <i class="bi bi-book text-warning me-3 fs-5"></i>
+                                            <div>
+                                                <small class="text-muted d-block">Jenjang</small>
+                                                <strong>S1 (Strata 1)</strong>
+                                            </div>
+                                        </div>
+                                    </li>
+                                    <li class="mb-0">
+                                        <div class="d-flex align-items-start">
+                                            <i class="bi bi-clock text-danger me-3 fs-5"></i>
+                                            <div>
+                                                <small class="text-muted d-block">Durasi Studi</small>
+                                                <strong>8 Semester (4 Tahun)</strong>
+                                            </div>
+                                        </div>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- Prospek Karir -->
+                        <div class="card border-0 shadow-sm mb-4">
+                            <div class="card-header bg-success text-white">
+                                <h5 class="mb-0"><i class="bi bi-briefcase me-2"></i>Prospek Karir</h5>
+                            </div>
+                            <div class="card-body">
+                                <ul class="list-unstyled mb-0">
+                                    <li class="mb-2"><i class="bi bi-chevron-right text-success me-2"></i>System Analyst</li>
+                                    <li class="mb-2"><i class="bi bi-chevron-right text-success me-2"></i>Software Developer</li>
+                                    <li class="mb-2"><i class="bi bi-chevron-right text-success me-2"></i>Database Administrator</li>
+                                    <li class="mb-2"><i class="bi bi-chevron-right text-success me-2"></i>IT Project Manager</li>
+                                    <li class="mb-2"><i class="bi bi-chevron-right text-success me-2"></i>Business Intelligence Analyst</li>
+                                    <li class="mb-2"><i class="bi bi-chevron-right text-success me-2"></i>Data Scientist</li>
+                                    <li class="mb-2"><i class="bi bi-chevron-right text-success me-2"></i>UI/UX Designer</li>
+                                    <li class="mb-0"><i class="bi bi-chevron-right text-success me-2"></i>IT Consultant</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- CTA -->
+                        <div class="card border-0 bg-primary text-white">
+                            <div class="card-body text-center p-4">
+                                <i class="bi bi-download fs-1 mb-3 d-block"></i>
+                                <h5 class="fw-bold mb-3">Download Brosur</h5>
+                                <p class="mb-3 small">Dapatkan informasi lengkap tentang Program Studi Sistem Informasi</p>
+                                <a href="#" class="btn btn-light">
+                                    <i class="bi bi-file-pdf me-2"></i>Download PDF
+                                </a>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white pt-5 pb-3">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4 mb-4">
+                    <h5 class="fw-bold mb-3">
+            <img src="https://si.mercubuana-yogya.ac.id/storage/new-logo-prodi-si-umby.webp" 
+                 alt="Logo Prodi SI UMBY"
+                 style="max-height: 50px; width: auto;" 
+                 class="me-2">
+                </i>Sistem Informasi UMBY
+                    </h5>
+                    <p class="text-white-50">Program Studi Sistem Informasi Fakultas Teknologi Informasi Universitas Mercu Buana Yogyakarta</p>
+                    <div class="d-flex gap-3">
+                        <a href="#" class="btn btn-outline-light btn-sm rounded-circle">
+                            <i class="bi bi-facebook"></i>
+                        </a>
+                        <a href="#" class="btn btn-outline-light btn-sm rounded-circle">
+                            <i class="bi bi-instagram"></i>
+                        </a>
+                        <a href="#" class="btn btn-outline-light btn-sm rounded-circle">
+                            <i class="bi bi-youtube"></i>
+                        </a>
+                        <a href="#" class="btn btn-outline-light btn-sm rounded-circle">
+                            <i class="bi bi-linkedin"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-6">
+                    <h6 class="fw-bold mb-3">Menu Utama</h6>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="profil.html" class="text-white-50 text-decoration-none">Profil</a></li>
+                        <li class="mb-2"><a href="kurikulum.html" class="text-white-50 text-decoration-none">Kurikulum</a></li>
+                        <li class="mb-2"><a href="dosen.html" class="text-white-50 text-decoration-none">Dosen</a></li>
+                        <li class="mb-2"><a href="berita.html" class="text-white-50 text-decoration-none">Berita</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h6 class="fw-bold mb-3">Layanan</h6>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="penelitian.html" class="text-white-50 text-decoration-none">Penelitian</a></li>
+                        <li class="mb-2"><a href="layanan.html" class="text-white-50 text-decoration-none">Dokumen & SOP</a></li>
+                        <li class="mb-2"><a href="kontak.html" class="text-white-50 text-decoration-none">FAQ</a></li>
+                        <li class="mb-2"><a href="kontak.html" class="text-white-50 text-decoration-none">Kontak</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-12">
+                    <h6 class="fw-bold mb-3">Kontak Kami</h6>
+                    <ul class="list-unstyled text-white-50">
+                        <li class="mb-2">
+                            <i class="bi bi-geo-alt-fill me-2"></i>
+                            Jl. Wates Km. 10, Yogyakarta
+                        </li>
+                        <li class="mb-2">
+                            <i class="bi bi-telephone-fill me-2"></i>
+                            (0274) 6498212
+                        </li>
+                        <li class="mb-2">
+                            <i class="bi bi-envelope-fill me-2"></i>
+                            si@mercubuana-yogya.ac.id
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <hr class="my-4 bg-white opacity-25">
+            <div class="text-center text-white-50">
+                <p class="mb-0">&copy; 2026 Program Studi Sistem Informasi UMBY. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="backToTop" class="btn btn-primary rounded-circle shadow position-fixed bottom-0 end-0 m-4" style="width: 50px; height: 50px; display: none;">
+        <i class="bi bi-arrow-up"></i>
+    </button>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+
+    <button id="backToTop" class="btn btn-primary rounded-circle shadow position-fixed bottom-0 end-0 m-4" style="width: 50px; height: 50px; display: none;">
+        <i class="bi bi-arrow-up"></i>
+    </button>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prodi Sistem Informasi - Universitas Mercu Buana Yogyakarta</title>
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+    <div class="container">
+        <a class="navbar-brand d-flex align-items-center" href="index.html">
+            <!-- Logo dari URL -->
+            <img src="https://si.mercubuana-yogya.ac.id/storage/new-logo-prodi-si-umby.webp" 
+                 alt="Logo Prodi SI UMBY" 
+     style="max-height: 40px; width: auto;" 
+     class="me-2">
+            <span class="fw-bold">Sistem Informasi</span>
+        </a>
+        <!-- Dark Mode Toggle -->
+        <div class="d-flex align-items-center ms-3 me-3">
+            <div class="form-check form-switch">
+                <input class="form-check-input" type="checkbox" id="darkModeToggle">
+                <label class="form-check-label text-white" for="darkModeToggle">
+                    <i class="bi bi-moon-stars"></i>
+                </label>
+            </div>
+        </div>
+        
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item">
+                    <a class="nav-link active" href="index.html">Beranda</a>
+                </li>
+<li class="nav-item dropdown">
+    <a class="nav-link dropdown-toggle nav-parent"
+       href="#"
+       data-bs-toggle="dropdown">
+       Profil
+    </a>
+    <ul class="dropdown-menu">
+        <li><a class="dropdown-item" href="profil.html">Tentang Prodi</a></li>
+        <li><a class="dropdown-item" href="visi-misi.html">Visi & Misi</a></li>
+        <li><a class="dropdown-item" href="struktur.html">Struktur Organisasi</a></li>
+    </ul>
+</li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="kurikulum.html">Kurikulum</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="dosen.html">Dosen</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="berita.html">Berita</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="penelitian.html">Penelitian</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="layanan.html">Layanan</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="kontak.html">Kontak</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- Hero Carousel -->
+<div id="heroCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel">
+    <div class="carousel-indicators">
+        <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active"></button>
+        <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1"></button>
+        <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2"></button>
+    </div>
+    <div class="carousel-inner">
+        <!-- Slide 1 dengan background gambar -->
+        <div class="carousel-item active">
+            <div class="hero-slide" style="
+                min-height: 100vh;
+                background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), 
+                            url('https://m-pmb.mercubuana-yogya.ac.id/wp-content/uploads/2025/07/Kampus-Sistem-Informasi-Unggulan-Universitas-Mercu-Buana-Yogyakarta-scaled.webp');
+                background-size: cover;
+                background-position: center;
+                background-repeat: no-repeat;
+            ">
+                <div class="container">
+                    <div class="row align-items-center min-vh-100">
+                        <div class="col-lg-8 text-white">
+                            <h1 class="display-3 fw-bold mb-4" data-aos="fade-up">Selamat Datang di Prodi Sistem Informasi</h1>
+                            <p class="lead mb-4" data-aos="fade-up" data-aos-delay="100">Membentuk profesional IT yang kompeten, inovatif, dan berintegritas untuk era digital</p>
+                            <div data-aos="fade-up" data-aos-delay="200">
+                                <a href="profil.html" class="btn btn-light btn-lg me-3">
+                                    <i class="bi bi-info-circle me-2"></i>Tentang Kami
+                                </a>
+                                <a href="kontak.html" class="btn btn-outline-light btn-lg">
+                                    <i class="bi bi-envelope me-2"></i>Hubungi Kami
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Slide 2 -->
+        <div class="carousel-item">
+            <div class="hero-slide" style="
+                min-height: 100vh;
+                background: linear-gradient(rgba(13, 110, 253, 0.7), rgba(13, 110, 253, 0.8)), 
+                            url('https://pmb.mercubuana-yogya.ac.id/images/berita-image/1624767119img_1729.jpg');
+                background-size: cover;
+                background-position: center;
+                background-repeat: no-repeat;
+            ">
+                <div class="container">
+                    <div class="row align-items-center min-vh-100">
+                        <div class="col-lg-8 text-white">
+                            <h1 class="display-3 fw-bold mb-4">Kurikulum Terakreditasi</h1>
+                            <p class="lead mb-4">Pembelajaran berbasis kompetensi dengan standar industri internasional</p>
+                            <a href="kurikulum.html" class="btn btn-light btn-lg">
+                                <i class="bi bi-book me-2"></i>Lihat Kurikulum
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Slide 3 -->
+        <div class="carousel-item">
+            <div class="hero-slide" style="
+                min-height: 100vh;
+                background: linear-gradient(rgba(25, 135, 84, 0.7), rgba(25, 135, 84, 0.8)), 
+                            url('https://zonajogja.com/wp-content/uploads/2021/09/umby2.jpg');
+                background-size: cover;
+                background-position: center;
+                background-repeat: no-repeat;
+            ">
+                <div class="container">
+                    <div class="row align-items-center min-vh-100">
+                        <div class="col-lg-8 text-white">
+                            <h1 class="display-3 fw-bold mb-4">Riset & Inovasi</h1>
+                            <p class="lead mb-4">Berkontribusi dalam penelitian dan pengembangan teknologi informasi</p>
+                            <a href="penelitian.html" class="btn btn-light btn-lg">
+                                <i class="bi bi-lightbulb me-2"></i>Lihat Penelitian
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span>
+    </button>
+</div>
+
+    <!-- Statistics Counter -->
+    <section class="py-5 bg-primary text-white">
+        <div class="container">
+            <div class="row text-center">
+                <div class="col-md-3 mb-4 mb-md-0">
+                    <i class="bi bi-people-fill fs-1 mb-3"></i>
+                    <h2 class="display-4 fw-bold counter" data-target="850">0</h2>
+                    <p class="mb-0">Mahasiswa Aktif</p>
+                </div>
+                <div class="col-md-3 mb-4 mb-md-0">
+                    <i class="bi bi-person-badge-fill fs-1 mb-3"></i>
+                    <h2 class="display-4 fw-bold counter" data-target="25">0</h2>
+                    <p class="mb-0">Dosen Berkualitas</p>
+                </div>
+                <div class="col-md-3 mb-4 mb-md-0">
+                    <i class="bi bi-trophy-fill fs-1 mb-3"></i>
+                    <h2 class="display-4 fw-bold counter" data-target="150">0</h2>
+                    <p class="mb-0">Prestasi</p>
+                </div>
+                <div class="col-md-3">
+                    <i class="bi bi-building-fill fs-1 mb-3"></i>
+                    <h2 class="display-4 fw-bold counter" data-target="45">0</h2>
+                    <p class="mb-0">Mitra Industri</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- About Section -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 mb-4 mb-lg-0">
+                    <div class="position-relative">
+                        <img src="https://ik.trn.asia/uploads/2023/12/1703657860933.jpeg" class="img-fluid rounded shadow" alt="Kampus">
+                        <div class="position-absolute bottom-0 start-0 m-4">
+                            <div class="badge bg-primary p-3 fs-5">
+                                <i class="bi bi-star-fill me-2"></i>Terakreditasi
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <h2 class="display-5 fw-bold mb-4">S1 SISTEM INFORMASI UMBY</h2>
+                    <p class="lead text-muted mb-4">
+                        Program Studi Sistem Informasi Universitas Mercu Buana Yogyakarta adalah program pendidikan unggulan yang fokus menghasilkan lulusan kompeten di bidang teknologi informasi dan sistem informasi.
+                    </p>
+                    <div class="row g-3 mb-4">
+                        <div class="col-sm-6">
+                            <div class="d-flex align-items-start">
+                                <i class="bi bi-check-circle-fill text-success fs-4 me-3"></i>
+                                <div>
+                                    <h5 class="mb-1">Kurikulum Modern</h5>
+                                    <p class="text-muted mb-0">Sesuai kebutuhan industri 4.0</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-sm-6">
+                            <div class="d-flex align-items-start">
+                                <i class="bi bi-check-circle-fill text-success fs-4 me-3"></i>
+                                <div>
+                                    <h5 class="mb-1">Dosen Berpengalaman</h5>
+                                    <p class="text-muted mb-0">Praktisi dan akademisi</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-sm-6">
+                            <div class="d-flex align-items-start">
+                                <i class="bi bi-check-circle-fill text-success fs-4 me-3"></i>
+                                <div>
+                                    <h5 class="mb-1">Fasilitas Lengkap</h5>
+                                    <p class="text-muted mb-0">Lab dan infrastruktur modern</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-sm-6">
+                            <div class="d-flex align-items-start">
+                                <i class="bi bi-check-circle-fill text-success fs-4 me-3"></i>
+                                <div>
+                                    <h5 class="mb-1">Kerjasama Industri</h5>
+                                    <p class="text-muted mb-0">Magang dan job placement</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="profil.html" class="btn btn-primary btn-lg">
+                        <i class="bi bi-arrow-right-circle me-2"></i>Selengkapnya
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Latest News -->
+    <section class="py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="display-5 fw-bold">Berita Terkini</h2>
+                <p class="lead text-muted">Update terbaru seputar kegiatan dan prestasi Prodi Sistem Informasi</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card border-0 shadow-sm h-100 hover-lift">
+                        <img src="https://fti.mercubuana-yogya.ac.id/storage/fti-kuliah-industri-ke-itdri-bandung-1024x606.webp" class="card-img-top" alt="Seminar">
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between align-items-center mb-3">
+                                <span class="badge bg-success">Kegiatan</span>
+                                <small class="text-muted"><i class="bi bi-calendar3 me-1"></i>10 Jan 2026</small>
+                            </div>
+                            <h5 class="card-title">Seminar Nasional Teknologi Informasi 2026</h5>
+                            <p class="card-text text-muted">Prodi SI UMBY menyelenggarakan seminar nasional dengan tema "AI dan Big Data untuk Transformasi Digital"...</p>
+                            <a href="#" class="btn btn-link p-0 text-decoration-none">
+                                Baca Selengkapnya <i class="bi bi-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card border-0 shadow-sm h-100 hover-lift">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmONDtQU1VaJCMgk3sYYOmhHz84_OT-bQ0Xg&s" class="card-img-top" alt="Prestasi">
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between align-items-center mb-3">
+                                <span class="badge bg-primary">Prestasi</span>
+                                <small class="text-muted"><i class="bi bi-calendar3 me-1"></i>05 Jan 2026</small>
+                            </div>
+                            <h5 class="card-title">Mahasiswa SI Juara Kompetisi Mobile Apps</h5>
+                            <p class="card-text text-muted">Tim mahasiswa SI berhasil meraih juara 1 dalam kompetisi pengembangan aplikasi mobile tingkat nasional...</p>
+                            <a href="#" class="btn btn-link p-0 text-decoration-none">
+                                Baca Selengkapnya <i class="bi bi-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card border-0 shadow-sm h-100 hover-lift">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_gSXjM1kdG2tnP45V-MDk9NNuxatc8Eeoqw&s" class="card-img-top" alt="Kerjasama">
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between align-items-center mb-3">
+                                <span class="badge bg-danger">Kerjasama</span>
+                                <small class="text-muted"><i class="bi bi-calendar3 me-1"></i>28 Des 2025</small>
+                            </div>
+                            <h5 class="card-title">MoU dengan PT Tech Innovation Indonesia</h5>
+                            <p class="card-text text-muted">Penandatanganan kerjasama untuk program magang dan pelatihan industri bagi mahasiswa SI UMBY...</p>
+                            <a href="#" class="btn btn-link p-0 text-decoration-none">
+                                Baca Selengkapnya <i class="bi bi-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center mt-5">
+                <a href="berita.html" class="btn btn-outline-primary btn-lg">
+                    Lihat Semua Berita <i class="bi bi-arrow-right ms-2"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-5 bg-primary text-white">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-8 text-center text-lg-start mb-4 mb-lg-0">
+                    <h2 class="display-6 fw-bold mb-3">Tertarik Bergabung dengan Kami?</h2>
+                    <p class="lead mb-0">Daftarkan diri Anda dan jadilah bagian dari keluarga besar Sistem Informasi UMBY</p>
+                </div>
+                <div class="col-lg-4 text-center text-lg-end">
+                    <a href="https://pmb.mercubuana-yogya.ac.id/" class="btn btn-light btn-lg">
+                        <i class="bi bi-person-plus me-2"></i>Daftar Sekarang
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+<!-- Testimoni Alumni Section -->
+<div class="mt-5">
+    <div class="text-center mb-4">
+        <h2 class="fw-bold" style="color: #2c3e50;">TESTIMONI ALUMNI</h2>
+        <p class="text-muted">Pengalaman dan kesuksesan alumni Sistem Informasi Telkom University</p>
+        <div class="mx-auto" style="width: 80px; height: 3px; background: linear-gradient(to right, #0073e6, #00aaff);"></div>
+    </div>
+
+    <div id="testimoniCarousel" class="carousel slide" data-bs-ride="carousel">
+     
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#testimoniCarousel" data-bs-slide-to="0" class="active"></button>
+            <button type="button" data-bs-target="#testimoniCarousel" data-bs-slide-to="1"></button>
+            <button type="button" data-bs-target="#testimoniCarousel" data-bs-slide-to="2"></button>
+        </div>
+        
+        <div class="carousel-inner">
+            <!-- Slide 1 -->
+            <div class="carousel-item active">
+                <div class="testimoni-carousel-item text-center p-5 bg-white rounded shadow-sm">
+                    <div class="mb-4">
+                        <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-1.2.1&auto=format&fit=crop&w=100&q=80" 
+                             class="rounded-circle border border-3 border-primary" 
+                             alt="Alumni 1" 
+                             style="width: 100px; height: 100px; object-fit: cover;">
+                    </div>
+                    <h5 class="fw-bold mb-2">Budi Santoso</h5>
+                    <p class="text-muted mb-3">Data Scientist • Tokopedia</p>
+                    <blockquote class="blockquote mb-0">
+                        <p class="lead fst-italic position-relative">
+                            <i class="bi bi-quote text-primary opacity-10 position-absolute" style="top: -15px; left: -15px; font-size: 3rem;"></i>
+                            "Kompetensi database dan analisis data yang saya dapatkan di Sistem Informasi Telkom University menjadi fondasi karir saya sebagai Data Scientist."
+                        </p>
+                        <footer class="blockquote-footer mt-3">
+                            <span class="badge bg-primary bg-opacity-10 text-primary">Lulusan 2018</span> • <cite title="Source Title">Senior Data Analyst</cite>
+                        </footer>
+                    </blockquote>
+                </div>
+            </div>
+            
+            <!-- Slide 2 -->
+            <div class="carousel-item">
+                <div class="testimoni-carousel-item text-center p-5 bg-white rounded shadow-sm">
+                    <div class="mb-4">
+                        <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?ixlib=rb-1.2.1&auto=format&fit=crop&w=100&q=80" 
+                             class="rounded-circle border border-3 border-success" 
+                             alt="Alumni 2" 
+                             style="width: 100px; height: 100px; object-fit: cover;">
+                    </div>
+                    <h5 class="fw-bold mb-2">Maya Indah</h5>
+                    <p class="text-muted mb-3">UI/UX Designer • Traveloka</p>
+                    <blockquote class="blockquote mb-0">
+                        <p class="lead fst-italic position-relative">
+                            <i class="bi bi-quote text-success opacity-10 position-absolute" style="top: -15px; left: -15px; font-size: 3rem;"></i>
+                            "Pembelajaran tentang human-computer interaction dan desain sistem sangat membantu karir saya di bidang UI/UX Design."
+                        </p>
+                        <footer class="blockquote-footer mt-3">
+                            <span class="badge bg-success bg-opacity-10 text-success">Lulusan 2020</span> • <cite title="Source Title">Product Designer</cite>
+                        </footer>
+                    </blockquote>
+                </div>
+            </div>
+            
+            <!-- Slide 3 -->
+            <div class="carousel-item">
+                <div class="testimoni-carousel-item text-center p-5 bg-white rounded shadow-sm">
+                    <div class="mb-4">
+                        <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?ixlib=rb-1.2.1&auto=format&fit=crop&w=100&q=80" 
+                             class="rounded-circle border border-3 border-warning" 
+                             alt="Alumni 3" 
+                             style="width: 100px; height: 100px; object-fit: cover;">
+                    </div>
+                    <h5 class="fw-bold mb-2">Arif Rahman</h5>
+                    <p class="text-muted mb-3">Cybersecurity Specialist • Bank Mandiri</p>
+                    <blockquote class="blockquote mb-0">
+                        <p class="lead fst-italic position-relative">
+                            <i class="bi bi-quote text-warning opacity-10 position-absolute" style="top: -15px; left: -15px; font-size: 3rem;"></i>
+                            "Mata kuliah keamanan sistem dan jaringan memberikan dasar yang kuat untuk karir saya di bidang cybersecurity."
+                        </p>
+                        <footer class="blockquote-footer mt-3">
+                            <span class="badge bg-warning bg-opacity-10 text-warning">Lulusan 2019</span> • <cite title="Source Title">Security Analyst</cite>
+                        </footer>
+                    </blockquote>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+     <!-- Footer -->
+    <footer class="bg-dark text-white pt-5 pb-3">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4 mb-4">
+                    <h5 class="fw-bold mb-3">
+            <img src="https://si.mercubuana-yogya.ac.id/storage/new-logo-prodi-si-umby.webp" 
+                 alt="Logo Prodi SI UMBY"
+                 style="max-height: 50px; width: auto;" 
+                 class="me-2">
+                </i>Sistem Informasi UMBY
+                    </h5>
+                    <p class="text-white-50">Program Studi Sistem Informasi Fakultas Teknologi Informasi Universitas Mercu Buana Yogyakarta</p>
+                    <div class="d-flex gap-3">
+                        <a href="#" class="btn btn-outline-light btn-sm rounded-circle">
+                            <i class="bi bi-facebook"></i>
+                        </a>
+                        <a href="#" class="btn btn-outline-light btn-sm rounded-circle">
+                            <i class="bi bi-instagram"></i>
+                        </a>
+                        <a href="#" class="btn btn-outline-light btn-sm rounded-circle">
+                            <i class="bi bi-youtube"></i>
+                        </a>
+                        <a href="#" class="btn btn-outline-light btn-sm rounded-circle">
+                            <i class="bi bi-linkedin"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-6">
+                    <h6 class="fw-bold mb-3">Menu Utama</h6>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="profil.html" class="text-white-50 text-decoration-none">Profil</a></li>
+                        <li class="mb-2"><a href="kurikulum.html" class="text-white-50 text-decoration-none">Kurikulum</a></li>
+                        <li class="mb-2"><a href="dosen.html" class="text-white-50 text-decoration-none">Dosen</a></li>
+                        <li class="mb-2"><a href="berita.html" class="text-white-50 text-decoration-none">Berita</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h6 class="fw-bold mb-3">Layanan</h6>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="penelitian.html" class="text-white-50 text-decoration-none">Penelitian</a></li>
+                        <li class="mb-2"><a href="layanan.html" class="text-white-50 text-decoration-none">Dokumen & SOP</a></li>
+                        <li class="mb-2"><a href="kontak.html" class="text-white-50 text-decoration-none">FAQ</a></li>
+                        <li class="mb-2"><a href="kontak.html" class="text-white-50 text-decoration-none">Kontak</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-12">
+                    <h6 class="fw-bold mb-3">Kontak Kami</h6>
+                    <ul class="list-unstyled text-white-50">
+                        <li class="mb-2">
+                            <i class="bi bi-geo-alt-fill me-2"></i>
+                            Jl. Wates Km. 10, Yogyakarta
+                        </li>
+                        <li class="mb-2">
+                            <i class="bi bi-telephone-fill me-2"></i>
+                            (0274) 6498212
+                        </li>
+                        <li class="mb-2">
+                            <i class="bi bi-envelope-fill me-2"></i>
+                            si@mercubuana-yogya.ac.id
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <hr class="my-4 bg-white opacity-25">
+            <div class="text-center text-white-50">
+                <p class="mb-0">&copy; 2026 Program Studi Sistem Informasi UMBY. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+
+    <!-- Back to Top Button -->
+    <button id="backToTop" class="btn btn-primary rounded-circle shadow position-fixed bottom-0 end-0 m-4" style="width: 50px; height: 50px; display: none;">
+        <i class="bi bi-arrow-up"></i>
+    </button>
+
+
+    <!-- AI CHAT BOT -->
+    <div id="chatbotWidget" class="chatbot-widget">
+      
+        <button id="chatbotToggle" class="chatbot-toggle-btn">
+            <i class="bi bi-robot"></i>
+            <span class="badge bg-danger badge-pulse"></span>
+        </button>
+        
+     
+        <div class="chatbot-container">
+
+            <div class="chatbot-header">
+                <div class="d-flex align-items-center">
+                    <div class="chatbot-avatar me-2">
+                        <i class="bi bi-robot"></i>
+                    </div>
+                    <div>
+                        <h6 class="mb-0 fw-bold">SI Assistant</h6>
+                        <small class="text-muted">Online • AI Chatbot</small>
+                    </div>
+                </div>
+                <button class="btn-close-chatbot">
+                    <i class="bi bi-x-lg"></i>
+                </button>
+            </div>
+            
+            <!-- Chat Messages -->
+            <div class="chatbot-messages" id="chatMessages">
+            
+            </div>
+            
+            <!-- Chat Input -->
+            <div class="chatbot-input">
+                <input type="text" 
+                       id="chatInput" 
+                       placeholder="Ketik pertanyaan Anda..." 
+                       autocomplete="off">
+                <button id="sendMessage" class="btn-send">
+                    <i class="bi bi-send-fill"></i>
+                </button>
+            </div>
+            
+            <!-- Chatbot Footer -->
+            <div class="chatbot-footer">
+                <small class="text-muted">
+                    <i class="bi bi-shield-check"></i> AI-powered • Privasi terjaga
+                </small>
+            </div>
+        </div>
+    </div>
+    <!-- END AI BOT -->
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>
